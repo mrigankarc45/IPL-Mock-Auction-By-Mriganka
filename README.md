@@ -2,13 +2,22 @@
 
 The quickest free public setup for this app is a Render Node web service connected to a GitHub repository.
 
-## 1. Put the app in GitHub
+## First upload
 
 1. Extract `gully-auction-online.zip`.
 2. Create a GitHub repository.
 3. Upload the extracted files so `render.yaml`, `server.js`, `index.html`, and `package.json` are at the repository root.
 
-## 2. Deploy on Render
+## Update the live site later
+
+1. Extract the newest project ZIP.
+2. In the same GitHub repository, replace the changed files (usually `index.html`) with the updated copies.
+3. Commit the changes to the branch linked to Render, usually `main`.
+4. Render automatically rebuilds after the commit when auto-deploy is enabled. If it does not, open the Render service's **Deploys** page and choose **Manual Deploy → Deploy latest commit**.
+
+The website URL stays the same. Keep `render.yaml`, `server.js`, and `package.json` at the repository root.
+
+## Deploy on Render
 
 1. Sign in to Render with GitHub.
 2. Choose **New → Blueprint** and select the repository.
@@ -17,9 +26,11 @@ The quickest free public setup for this app is a Render Node web service connect
 
 The included `render.yaml` configures the Node service. No paid add-ons or API keys are needed.
 
-## 3. Play with friends
+## Play with friends
 
 Open the `onrender.com` URL. One person creates a room and shares its six-character code. Friends open that same URL and enter the code under **Join room**.
+
+The team badges load from the IPL documents host. If a logo image cannot load, the app shows that team's abbreviation in its place.
 
 ## Free-tier limits
 
